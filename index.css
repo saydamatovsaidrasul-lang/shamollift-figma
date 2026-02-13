@@ -1,0 +1,256 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: sans-serif;
+  background-color: #171717;
+  color: #fff;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100px;
+  padding: 4rem;
+}
+nav .links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+
+a {
+  display: flex;
+  text-decoration: none;
+  color: #fff;
+  gap: 30px;
+}
+
+button {
+  padding-top: 16px;
+  padding-right: 32px;
+  padding-bottom: 16px;
+  padding-left: 32px;
+  gap: 16px;
+  border-radius: 10px;
+  background: linear-gradient(139.94deg, #5c5c5c 1.86%, #cdcbcb 44.24%, #5c5c5c 96.52%);
+  color: #111111;
+  font-family: Inter;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+
+header {
+  background-image: url(./background.png);
+  width: 1440px;
+  height: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem;
+}
+header .body {
+  background: rgba(255, 255, 255, 0.1490196078);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+  width: 718px;
+  height: 490px;
+  padding-top: 40px;
+  padding-right: 40px;
+  padding-bottom: 48px;
+  padding-left: 40px;
+  gap: 16px;
+  border-radius: 20px;
+}
+header p {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+
+h1 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 80px;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+
+p {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+
+h2 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 56px;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+
+.first {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.first .matn,
+.first .rasm {
+  margin: 30px;
+}
+.first .matn {
+  margin-top: 4rem;
+}
+
+section {
+  margin-top: 9rem;
+  margin-left: 5rem;
+  margin-right: 5rem;
+}
+section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.sss {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.sss .card {
+  border: 1px solid rgba(255, 255, 255, 0.5019607843);
+  width: 400px;
+  height: 492px;
+  gap: 24px;
+  border-radius: 20px;
+  padding-top: 16px;
+  padding-right: 16px;
+  padding-bottom: 32px;
+  padding-left: 16px;
+  border-width: 1px;
+  place-items: center;
+  margin-bottom: 2rem;
+}
+.sss .card h3,
+.sss .card button {
+  margin-top: 1rem;
+}
+.sss .card button {
+  width: 368px;
+  height: 54px;
+  gap: 16px;
+  border-radius: 10px;
+  padding-top: 16px;
+  padding-right: 32px;
+  padding-bottom: 16px;
+  padding-left: 32px;
+}
+
+.third .kuluch {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.third .kuluch .ttt {
+  width: 402px;
+  height: 290px;
+  gap: 8px;
+  border-radius: 20px;
+  border-width: 1px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.5019607843);
+  margin-bottom: 2rem;
+}
+
+h4 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+
+.fourst {
+  background-color: rgb(61, 61, 61);
+  margin: 0;
+  padding: 0;
+  height: 246px;
+  padding-top: 48px;
+}
+.fourst .butns {
+  margin-left: 10rem;
+  margin-right: 10rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.fourst .butns button {
+  width: 189px;
+  height: 54px;
+  gap: 16px;
+  border-radius: 10px;
+}
+
+.six {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.six .texts {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+}
+.six .texts .br {
+  width: 612px;
+  height: 53px;
+  border-radius: 5px;
+  padding: 16px;
+}
+.six .texts .ik {
+  width: 612px;
+  height: 100px;
+  gap: 10px;
+  border-radius: 5px;
+  padding: 16px;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100px;
+  margin-top: 100px;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 4rem;
+}
+footer .links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  font-weight: 600;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 140%;
+  letter-spacing: 2%;
+}/*# sourceMappingURL=index.css.map */
